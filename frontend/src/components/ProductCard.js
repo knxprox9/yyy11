@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import styled from 'styled-components';
-import { SiVisa, SiGooglepay, SiRoblox } from 'react-icons/si';
+import { SiVisa, SiGooglepay, SiRoblox, SiPlaystation, SiGoogleplay, SiSteam, SiAmazon, SiItunes, SiEpicgames, SiRazer } from 'react-icons/si';
 import { FiTruck, FiShield, FiGift, FiX } from 'react-icons/fi';
 import ToggleButton from './ToggleButton';
 

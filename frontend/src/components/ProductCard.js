@@ -24,21 +24,49 @@ const ProductCard = () => {
               <FiX size={16} />
             </button>
             <div className="mini-content">
-              {/* نفس أزرار/أيقونات الدفع الموجودة في الكرت الأصلي بنفس التصميم والحجم */}
+              {/* نفس أزرار/أيقونات الدفع الموجودة في الكرت الأصلي بنفس التصميم والحجم + الأزرار المطلوبة دون تكرار */}
               <div className="mini-payments">
                 <ul className="colors-container">
-                  <li className="payment-card visa" aria-label="Visa">
-                    <div className="card-icon real-icon visa"><SiVisa size={20} color="#1434CB"/></div>
-                  </li>
-                  <li className="payment-card google" aria-label="Google Pay">
-                    <div className="card-icon real-icon google"><SiGooglepay size={20} color="#4285F4"/></div>
-                  </li>
-                  <li className="payment-card mastercard" aria-label="Mastercard">
-                    <div className="card-icon real-icon mastercard"><img src="/assets/mastercard.svg" alt="Mastercard" style={{height: '16px', width: 'auto'}}/></div>
-                  </li>
-                  <li className="payment-card roblox" aria-label="Roblox">
-                    <div className="card-icon real-icon roblox"><SiRoblox size={20} color="#E2231A"/></div>
-                  </li>
+                  {(() => {
+                    // الأساسيات الحالية
+                    const base = [
+                      { key: 'Visa', label: 'Visa', node: <SiVisa size={20} color="#1434CB"/>, cls: 'visa' },
+                      { key: 'Google Pay', label: 'Google Pay', node: <SiGooglepay size={20} color="#4285F4"/>, cls: 'google' },
+                      { key: 'Mastercard', label: 'Mastercard', node: <img src="/assets/mastercard.svg" alt="Mastercard" style={{height: '16px', width: 'auto'}}/>, cls: 'mastercard' },
+                      { key: 'Roblox', label: 'Roblox', node: <SiRoblox size={20} color="#E2231A"/>, cls: 'roblox' },
+                    ];
+
+                    // العناصر المطلوبة الجديدة
+                    const requested = [
+                      { key: 'PlayStation (SA)', label: 'PlayStation (SA)', node: <SiPlaystation size={20} color="#003791"/>, cls: 'playstation' },
+                      { key: 'PlayStation (US)', label: 'PlayStation (US)', node: <SiPlaystation size={20} color="#003791"/>, cls: 'playstation' },
+                      { key: 'PlayStation (AE)', label: 'PlayStation (AE)', node: <SiPlaystation size={20} color="#003791"/>, cls: 'playstation' },
+                      { key: 'Fortnite', label: 'Fortnite', node: <TbBrandFortnite size={20} color="#6A5ACD"/>, cls: 'fortnite' },
+                      { key: 'Razer Gold', label: 'Razer Gold', node: <SiRazer size={20} color="#00FF00"/>, cls: 'razer' },
+                      { key: 'CrossFire', label: 'CrossFire', node: <span style={{fontSize: 9, fontWeight: 800}}>CrossFire</span>, cls: 'crossfire' },
+                      { key: 'iTunes', label: 'iTunes', node: <SiItunes size={20} color="#FA2D48"/>, cls: 'itunes' },
+                      { key: 'Google Play', label: 'Google Play', node: <SiGoogleplay size={20} color="#34A853"/>, cls: 'googleplay' },
+                      { key: 'Steam', label: 'Steam', node: <SiSteam size={20} color="#0B1A2E"/>, cls: 'steam' },
+                      { key: 'Amazon', label: 'Amazon', node: <SiAmazon size={20} color="#FF9900"/>, cls: 'amazon' },
+                      { key: 'Shein', label: 'Shein', node: <span style={{fontSize: 9, fontWeight: 800}}>SHEIN</span>, cls: 'shein' },
+                      { key: 'Flower Art', label: 'Flower Art', node: <span style={{fontSize: 9, fontWeight: 800}}>Flower</span>, cls: 'flower' },
+                    ];
+
+                    // دمج بدون تكرار حسب الاسم
+                    const seen = new Set();
+                    const all = [...base, ...requested].filter(item => {
+                      const name = item.key.toLowerCase();
+                      if (seen.has(name)) return false;
+                      seen.add(name);
+                      return true;
+                    });
+
+                    return all.map(({key, label, node, cls}) => (
+                      <li key={key} className={`payment-card ${cls}`} aria-label={label}>
+                        <div className={`card-icon real-icon ${cls}`}>{node}</div>
+                      </li>
+                    ));
+                  })()}
                 </ul>
               </div>
             </div>

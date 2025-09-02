@@ -224,6 +224,7 @@ const StyledWrapper = styled.div`
   .mini-overlay .colors-container {
     list-style-type: none;
     display: flex;
+    flex-wrap: wrap; /* allow multiple rows for many buttons */
     align-items: center;
     justify-content: space-between;
     gap: 0.3rem;

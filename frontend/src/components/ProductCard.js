@@ -62,6 +62,7 @@ const ProductCard = () => {
                   </li>
                   <li className="payment-card fortnite" aria-label="Fortnite">
                     <div className="card-icon real-icon fortnite"><TbBrandFortnite size={20} color="#6A5ACD"/></div>
+                    <div className="label-text">Fortnite</div>
                   </li>
                   <li className="payment-card razer" aria-label="Razer Gold">
                     <div className="card-icon real-icon razer"><SiRazer size={20} color="#00FF00"/></div>

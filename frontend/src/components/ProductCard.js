@@ -32,6 +32,7 @@ const ProductCard = () => {
                   {/* الموجود سابقاً */}
                   <li className="payment-card visa" aria-label="Visa">
                     <div className="card-icon real-icon visa"><SiVisa size={20} color="#1434CB"/></div>
+                    <div className="label-text">Visa</div>
                   </li>
                   <li className="payment-card google" aria-label="Google Pay">
                     <div className="card-icon real-icon google"><SiGooglepay size={20} color="#4285F4"/></div>

@@ -276,6 +276,9 @@ const StyledWrapper = styled.div`
     max-width: 240px; /* تبقى 4 أعمدة فقط */
   }
   .mini-overlay .payment-card { position: relative; cursor: pointer; transition: transform 0.2s ease; }
+  /* ضمان توحيد القياس: إزالة قواعد خاصة لروبلكس */
+  .mini-overlay .payment-card.roblox .real-icon svg { width: 22px; height: 22px; }
+
   .mini-overlay .payment-card:hover { transform: scale(1.1); }
   .mini-overlay .payment-card .card-icon { height: 100%; width: auto; border-radius: 3px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2); }
   .mini-overlay .payment-card .real-icon { display: flex; align-items: center; justify-content: center; background: white; padding: 4px 6px; border-radius: 6px; overflow: hidden; }

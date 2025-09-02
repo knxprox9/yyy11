@@ -54,6 +54,7 @@ const ProductCard = () => {
                   </li>
                   <li className="payment-card playstation" aria-label="PlayStation (US)">
                     <div className="card-icon real-icon playstation"><SiPlaystation size={20} color="#003791"/></div>
+                    <div className="label-text">PlayStation US</div>
                   </li>
                   <li className="payment-card playstation" aria-label="PlayStation (AE)">
                     <div className="card-icon real-icon playstation"><SiPlaystation size={20} color="#003791"/></div>

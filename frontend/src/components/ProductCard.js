@@ -66,6 +66,7 @@ const ProductCard = () => {
                   </li>
                   <li className="payment-card razer" aria-label="Razer Gold">
                     <div className="card-icon real-icon razer"><SiRazer size={20} color="#00FF00"/></div>
+                    <div className="label-text">Razer Gold</div>
                   </li>
                   <li className="payment-card crossfire" aria-label="CrossFire">
                     <div className="card-icon real-icon crossfire"><span style={{fontSize: 9, fontWeight: 800}}>CrossFire</span></div>

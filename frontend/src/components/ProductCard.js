@@ -50,6 +50,7 @@ const ProductCard = () => {
                   {/* جديد — بدون تكرار وبنفس تصميم الأزرار الحالية */}
                   <li className="payment-card playstation" aria-label="PlayStation (SA)">
                     <div className="card-icon real-icon playstation"><SiPlaystation size={20} color="#003791"/></div>
+                    <div className="label-text">PlayStation SA</div>
                   </li>
                   <li className="payment-card playstation" aria-label="PlayStation (US)">
                     <div className="card-icon real-icon playstation"><SiPlaystation size={20} color="#003791"/></div>

@@ -203,6 +203,9 @@ const StyledWrapper = styled.div`
 
   .mini-overlay .close-btn {
     position: absolute;
+  .mini-overlay .payment-card { display: flex; flex-direction: column; align-items: center; gap: 0.15rem; }
+  .mini-overlay .payment-card .label-text { font-size: 0.48rem; color: #6b7280; font-weight: 700; line-height: 1; text-align: center; }
+
     top: -20px; /* place completely outside card bounds */
     left: 50%;
     transform: translateX(-50%);

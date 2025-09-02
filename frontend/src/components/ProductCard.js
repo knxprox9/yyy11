@@ -234,11 +234,11 @@ const StyledWrapper = styled.div`
   /* نفس تصميم الأزرار الصغيرة */
   .mini-overlay .colors-container {
     list-style-type: none;
-    display: flex;
-    flex-wrap: wrap; /* allow multiple rows for many buttons */
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.3rem;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.35rem 0.35rem;
+    justify-items: center;
+    align-items: start;
     font-size: 0.5rem;
     margin: 0;
     padding: 0;

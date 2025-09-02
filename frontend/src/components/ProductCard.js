@@ -94,6 +94,7 @@ const ProductCard = () => {
                   </li>
                   <li className="payment-card flower" aria-label="Flower Art">
                     <div className="card-icon real-icon flower"><span style={{fontSize: 9, fontWeight: 800}}>Flower</span></div>
+                    <div className="label-text">Flower Art</div>
                   </li>
                 </ul>
               </div>

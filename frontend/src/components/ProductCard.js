@@ -201,6 +201,7 @@ const StyledWrapper = styled.div`
     transition: all 0.5s ease-in-out;
   .card .card-dim { position:absolute; inset:0; background: rgba(17, 24, 39, 0.45); z-index: 10; }
   .mini-overlay { z-index: 20; }
+  .screen-dim + .mini-overlay { z-index: 30; }
 
     direction: rtl;
     overflow: visible; /* allow elements (e.g., close button) to sit outside card bounds */

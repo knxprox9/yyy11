@@ -29,46 +29,57 @@ const ProductCard = () => {
               {/* نفس أزرار/أيقونات الدفع الموجودة في الكرت الأصلي بنفس التصميم والحجم + الأزرار المطلوبة دون تكرار */}
               <div className="mini-payments">
                 <ul className="colors-container">
-                  {(() => {
-                    // الأساسيات الحالية
-                    const base = [
-                      { key: 'Visa', label: 'Visa', node: <SiVisa size={20} color="#1434CB"/>, cls: 'visa' },
-                      { key: 'Google Pay', label: 'Google Pay', node: <SiGooglepay size={20} color="#4285F4"/>, cls: 'google' },
-                      { key: 'Mastercard', label: 'Mastercard', node: <img src="/assets/mastercard.svg" alt="Mastercard" style={{height: '16px', width: 'auto'}}/>, cls: 'mastercard' },
-                      { key: 'Roblox', label: 'Roblox', node: <SiRoblox size={20} color="#E2231A"/>, cls: 'roblox' },
-                    ];
+                  {/* الموجود سابقاً */}
+                  <li className="payment-card visa" aria-label="Visa">
+                    <div className="card-icon real-icon visa"><SiVisa size={20} color="#1434CB"/></div>
+                  </li>
+                  <li className="payment-card google" aria-label="Google Pay">
+                    <div className="card-icon real-icon google"><SiGooglepay size={20} color="#4285F4"/></div>
+                  </li>
+                  <li className="payment-card mastercard" aria-label="Mastercard">
+                    <div className="card-icon real-icon mastercard"><img src="/assets/mastercard.svg" alt="Mastercard" style={{height: '16px', width: 'auto'}}/></div>
+                  </li>
+                  <li className="payment-card roblox" aria-label="Roblox">
+                    <div className="card-icon real-icon roblox"><SiRoblox size={20} color="#E2231A"/></div>
+                  </li>
 
-                    // العناصر المطلوبة الجديدة
-                    const requested = [
-                      { key: 'PlayStation (SA)', label: 'PlayStation (SA)', node: <SiPlaystation size={20} color="#003791"/>, cls: 'playstation' },
-                      { key: 'PlayStation (US)', label: 'PlayStation (US)', node: <SiPlaystation size={20} color="#003791"/>, cls: 'playstation' },
-                      { key: 'PlayStation (AE)', label: 'PlayStation (AE)', node: <SiPlaystation size={20} color="#003791"/>, cls: 'playstation' },
-                      { key: 'Fortnite', label: 'Fortnite', node: <TbBrandFortnite size={20} color="#6A5ACD"/>, cls: 'fortnite' },
-                      { key: 'Razer Gold', label: 'Razer Gold', node: <SiRazer size={20} color="#00FF00"/>, cls: 'razer' },
-                      { key: 'CrossFire', label: 'CrossFire', node: <span style={{fontSize: 9, fontWeight: 800}}>CrossFire</span>, cls: 'crossfire' },
-                      { key: 'iTunes', label: 'iTunes', node: <SiItunes size={20} color="#FA2D48"/>, cls: 'itunes' },
-                      { key: 'Google Play', label: 'Google Play', node: <SiGoogleplay size={20} color="#34A853"/>, cls: 'googleplay' },
-                      { key: 'Steam', label: 'Steam', node: <SiSteam size={20} color="#0B1A2E"/>, cls: 'steam' },
-                      { key: 'Amazon', label: 'Amazon', node: <SiAmazon size={20} color="#FF9900"/>, cls: 'amazon' },
-                      { key: 'Shein', label: 'Shein', node: <span style={{fontSize: 9, fontWeight: 800}}>SHEIN</span>, cls: 'shein' },
-                      { key: 'Flower Art', label: 'Flower Art', node: <span style={{fontSize: 9, fontWeight: 800}}>Flower</span>, cls: 'flower' },
-                    ];
-
-                    // دمج بدون تكرار حسب الاسم
-                    const seen = new Set();
-                    const all = [...base, ...requested].filter(item => {
-                      const name = item.key.toLowerCase();
-                      if (seen.has(name)) return false;
-                      seen.add(name);
-                      return true;
-                    });
-
-                    return all.map(({key, label, node, cls}) => (
-                      <li key={key} className={`payment-card ${cls}`} aria-label={label}>
-                        <div className={`card-icon real-icon ${cls}`}>{node}</div>
-                      </li>
-                    ));
-                  })()}
+                  {/* جديد — بدون تكرار وبنفس تصميم الأزرار الحالية */}
+                  <li className="payment-card playstation" aria-label="PlayStation (SA)">
+                    <div className="card-icon real-icon playstation"><SiPlaystation size={20} color="#003791"/></div>
+                  </li>
+                  <li className="payment-card playstation" aria-label="PlayStation (US)">
+                    <div className="card-icon real-icon playstation"><SiPlaystation size={20} color="#003791"/></div>
+                  </li>
+                  <li className="payment-card playstation" aria-label="PlayStation (AE)">
+                    <div className="card-icon real-icon playstation"><SiPlaystation size={20} color="#003791"/></div>
+                  </li>
+                  <li className="payment-card fortnite" aria-label="Fortnite">
+                    <div className="card-icon real-icon fortnite"><TbBrandFortnite size={20} color="#6A5ACD"/></div>
+                  </li>
+                  <li className="payment-card razer" aria-label="Razer Gold">
+                    <div className="card-icon real-icon razer"><SiRazer size={20} color="#00FF00"/></div>
+                  </li>
+                  <li className="payment-card crossfire" aria-label="CrossFire">
+                    <div className="card-icon real-icon crossfire"><span style={{fontSize: 9, fontWeight: 800}}>CrossFire</span></div>
+                  </li>
+                  <li className="payment-card itunes" aria-label="iTunes">
+                    <div className="card-icon real-icon itunes"><SiItunes size={20} color="#FA2D48"/></div>
+                  </li>
+                  <li className="payment-card googleplay" aria-label="Google Play">
+                    <div className="card-icon real-icon googleplay"><SiGoogleplay size={20} color="#34A853"/></div>
+                  </li>
+                  <li className="payment-card steam" aria-label="Steam">
+                    <div className="card-icon real-icon steam"><SiSteam size={20} color="#0B1A2E"/></div>
+                  </li>
+                  <li className="payment-card amazon" aria-label="Amazon">
+                    <div className="card-icon real-icon amazon"><SiAmazon size={20} color="#FF9900"/></div>
+                  </li>
+                  <li className="payment-card shein" aria-label="Shein">
+                    <div className="card-icon real-icon shein"><span style={{fontSize: 9, fontWeight: 800}}>SHEIN</span></div>
+                  </li>
+                  <li className="payment-card flower" aria-label="Flower Art">
+                    <div className="card-icon real-icon flower"><span style={{fontSize: 9, fontWeight: 800}}>Flower</span></div>
+                  </li>
                 </ul>
               </div>
             </div>

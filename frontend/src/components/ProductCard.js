@@ -82,6 +82,7 @@ const ProductCard = () => {
                   </li>
                   <li className="payment-card steam" aria-label="Steam">
                     <div className="card-icon real-icon steam"><SiSteam size={20} color="#0B1A2E"/></div>
+                    <div className="label-text">Steam</div>
                   </li>
                   <li className="payment-card amazon" aria-label="Amazon">
                     <div className="card-icon real-icon amazon"><SiAmazon size={20} color="#FF9900"/></div>

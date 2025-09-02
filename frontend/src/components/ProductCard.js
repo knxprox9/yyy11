@@ -138,6 +138,9 @@ const ProductCard = () => {
             <div className="colors">
               <ul className="colors-container">
                 <li className="payment-card visa" aria-label="Visa">
+  /* حاوية الكرت أعلى التعتيم لضمان النقر داخلها فقط */
+  .card { position: relative; z-index: 10; }
+
                   <div className="card-icon real-icon visa"><SiVisa size={20} color="#1434CB"/></div>
                 </li>
                 <li className="payment-card google" aria-label="Google Pay">

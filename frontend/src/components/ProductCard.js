@@ -70,6 +70,7 @@ const ProductCard = () => {
                   </li>
                   <li className="payment-card crossfire" aria-label="CrossFire">
                     <div className="card-icon real-icon crossfire"><span style={{fontSize: 9, fontWeight: 800}}>CrossFire</span></div>
+                    <div className="label-text">CrossFire</div>
                   </li>
                   <li className="payment-card itunes" aria-label="iTunes">
                     <div className="card-icon real-icon itunes"><SiItunes size={20} color="#FA2D48"/></div>

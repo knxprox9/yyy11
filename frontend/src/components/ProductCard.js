@@ -144,7 +144,7 @@ const StyledWrapper = styled.div`
   .mini-overlay { z-index: 20; }
 
     direction: rtl;
-    overflow: hidden; /* ensure overlay matches rounded corners */
+    overflow: visible; /* allow elements (e.g., close button) to sit outside card bounds */
   }
 
   /* Mini overlay that matches the card bounds */

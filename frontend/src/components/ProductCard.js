@@ -141,6 +141,8 @@ const ProductCard = () => {
                   <div className="card-icon real-icon visa"><SiVisa size={20} color="#1434CB"/></div>
                 </li>
                 <li className="payment-card google" aria-label="Google Pay">
+  .screen-dim { position: fixed; inset: 0; background: rgba(17,24,39,0.55); backdrop-filter: blur(0.5px); z-index: 15; }
+
                   <div className="card-icon real-icon google"><SiGooglepay size={20} color="#4285F4"/></div>
                 </li>
                 <li className="payment-card mastercard" aria-label="Mastercard">

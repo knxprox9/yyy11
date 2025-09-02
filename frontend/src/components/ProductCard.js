@@ -273,7 +273,7 @@ const StyledWrapper = styled.div`
   .mini-overlay .payment-card .card-icon { height: 100%; width: auto; border-radius: 3px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2); }
   .mini-overlay .payment-card .real-icon { display: flex; align-items: center; justify-content: center; background: white; padding: 2px 6px; border-radius: 4px; overflow: hidden; }
   .mini-overlay .payment-card .real-icon svg,
-  .mini-overlay .payment-card .real-icon img { transform: scale(1.35); transform-origin: center; }
+  .mini-overlay .payment-card .real-icon img { transform: scale(1.25); transform-origin: center; }
   .mini-overlay .payment-card.roblox .real-icon svg { width: 28px; height: 16px; }
 
   .card .image-container {

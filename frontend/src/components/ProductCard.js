@@ -238,9 +238,8 @@ const StyledWrapper = styled.div`
     border-radius: 999px;
     width: 26px;
     height: 26px;
-  /* حجم موحّد للأزرار (الحاوية) داخل النافذة العائمة */
-  .mini-overlay .payment-card { width: 42px; height: 42px; }
-  .mini-overlay .payment-card .card-icon.real-icon { width: 42px; height: 28px; display: flex; align-items: center; justify-content: center; }
+  /* حجم موحّد للزر (مربع الأيقونة) داخل النافذة العائمة */
+  .mini-overlay .payment-card .card-icon.real-icon { width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; }
 
     display: inline-flex;
     align-items: center;

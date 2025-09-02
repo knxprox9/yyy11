@@ -15,9 +15,9 @@ const ProductCard = () => {
 
   return (
     <StyledWrapper data-open={miniOpen}>
-      {/* Full-screen dim background when mini overlay is open */}
-      {miniOpen && <div className="screen-dim" onClick={() => setMiniOpen(false)} aria-hidden="true" />}
       <div className="card">
+        {/* Full-screen dim background when mini overlay is open */}
+        {miniOpen && <div className="screen-dim" onClick={() => setMiniOpen(false)} aria-hidden="true" />}
 
         {/* Floating mini page overlay (same size as the card) */}
         {miniOpen && (

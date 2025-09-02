@@ -278,7 +278,7 @@ const StyledWrapper = styled.div`
     width: 100%;
     max-width: 240px; /* تبقى 4 أعمدة فقط */
   }
-  .mini-overlay .payment-card { position: relative; cursor: pointer; transition: transform 0.2s ease; }
+  .mini-overlay .payment-card { position: relative; cursor: pointer; transition: transform 0.2s ease; width: 56px; }
   /* ضمان توحيد القياس: إزالة قواعد خاصة لروبلكس */
   .mini-overlay .payment-card.roblox .real-icon svg { width: 22px; height: 22px; }
 

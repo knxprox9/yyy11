@@ -268,8 +268,8 @@ const StyledWrapper = styled.div`
   .mini-overlay .colors-container {
     list-style-type: none;
     display: grid;
-    grid-template-columns: repeat(4, 48px); /* 4 أعمدة ثابتة داخل عرض البطاقة */
-    gap: 8px 8px; /* تباعد مُحسن مع الحفاظ على الملاءمة داخل 216px */
+    grid-template-columns: repeat(4, 46px); /* 4 أعمدة ثابتة داخل عرض البطاقة */
+    gap: 10px 10px; /* زيادة التباعد مع الحفاظ على الملاءمة داخل 216px */
     justify-content: center;
     justify-items: center;
     align-items: start;

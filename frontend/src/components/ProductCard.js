@@ -36,6 +36,7 @@ const ProductCard = () => {
                   </li>
                   <li className="payment-card google" aria-label="Google Pay">
                     <div className="card-icon real-icon google"><SiGooglepay size={20} color="#4285F4"/></div>
+                    <div className="label-text">Google Pay</div>
                   </li>
                   <li className="payment-card mastercard" aria-label="Mastercard">
                     <div className="card-icon real-icon mastercard"><img src="/assets/mastercard.svg" alt="Mastercard" style={{height: '16px', width: 'auto'}}/></div>

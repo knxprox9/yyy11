@@ -162,7 +162,7 @@ const StyledWrapper = styled.div`
 
   .mini-overlay .close-btn {
     position: absolute;
-    top: 2px;
+    top: -10px; /* push outside card bounds */
     left: 50%;
     transform: translateX(-50%);
     background: #111827;

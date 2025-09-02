@@ -217,7 +217,7 @@ const StyledWrapper = styled.div`
     inset: 0;
     background: transparent; /* make overlay transparent */
     border-radius: inherit;
-    z-index: 20;
+    z-index: 10000; /* أعلى من الشاشة المعتمة */
     display: flex;
     flex-direction: column;
     box-shadow: none; /* remove shadow so only buttons show */

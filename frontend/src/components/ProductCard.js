@@ -244,6 +244,10 @@ const StyledWrapper = styled.div`
     padding: 0.75rem 0.75rem 1rem 0.75rem;
     padding-top: 2.2rem; /* leave room for close btn */
     color: #374151;
+  /* توحيد حجم الأيقونات في النافذة العائمة وتكبيرها قليلاً */
+  .mini-overlay .payment-card .card-icon.real-icon svg,
+  .mini-overlay .payment-card .card-icon.real-icon img { width: 22px; height: 22px; }
+
     height: 100%;
   }
   .mini-payments { display:flex; justify-content:center; }

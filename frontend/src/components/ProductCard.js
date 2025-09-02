@@ -268,15 +268,16 @@ const StyledWrapper = styled.div`
   .mini-overlay .colors-container {
     list-style-type: none;
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 1rem 0.8rem; /* زيادة المسافات أكثر */
+    grid-template-columns: repeat(4, 48px); /* 4 أعمدة ثابتة داخل عرض البطاقة */
+    gap: 8px 8px; /* تباعد مُحسن مع الحفاظ على الملاءمة داخل 216px */
+    justify-content: center;
     justify-items: center;
     align-items: start;
     font-size: 0.5rem;
     margin: 0;
     padding: 0;
     width: 100%;
-    max-width: 240px; /* تبقى 4 أعمدة فقط */
+    max-width: 216px; /* عرض مناسب للبطاقة بعد خصم الحواف */
   }
   .mini-overlay .payment-card { position: relative; cursor: pointer; transition: transform 0.2s ease; width: 56px; }
   /* ضمان توحيد القياس: إزالة قواعد خاصة لروبلكس */

@@ -255,14 +255,14 @@ const StyledWrapper = styled.div`
     list-style-type: none;
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 0.35rem 0.35rem;
+    gap: 0.6rem 0.5rem; /* زيادة المسافات لتجنب التكدس */
     justify-items: center;
     align-items: start;
     font-size: 0.5rem;
     margin: 0;
     padding: 0;
     width: 100%;
-    max-width: 200px;
+    max-width: 220px; /* مساحة أكبر قليلاً لاستيعاب الفجوات مع بقاء 4 أعمدة */
   }
   .mini-overlay .payment-card { height: 18px; position: relative; cursor: pointer; transition: transform 0.2s ease; }
   .mini-overlay .payment-card:hover { transform: scale(1.1); }

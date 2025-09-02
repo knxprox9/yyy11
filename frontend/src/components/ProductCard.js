@@ -44,6 +44,7 @@ const ProductCard = () => {
                   </li>
                   <li className="payment-card roblox" aria-label="Roblox">
                     <div className="card-icon real-icon roblox"><SiRoblox size={20} color="#E2231A"/></div>
+                    <div className="label-text">Roblox</div>
                   </li>
 
                   {/* جديد — بدون تكرار وبنفس تصميم الأزرار الحالية */}
